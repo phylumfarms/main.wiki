@@ -13,6 +13,8 @@ A chaque synchronisation, la colonne "last_down_time" est alimentée par l'envoi
 Donc a chaque synchronisation ou tout se passe bien, on a la date du dernier upload (last_upload_time) et la date de la synchronisation précédente (last_down_time)
 
 
+***
+
 **DRAFT** : Suppression d'un RemoteUser de la base consolidée.
 
 S'en inspirer pour supprimer les lignes en trops dans ml_user
