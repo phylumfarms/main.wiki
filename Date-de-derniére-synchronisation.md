@@ -12,6 +12,13 @@ A chaque synchronisation, la colonne "last_down_time" est alimentée par l'envoi
 
 Donc a chaque synchronisation ou tout se passe bien, on a la date du dernier upload (last_upload_time) et la date de la synchronisation précédente (last_down_time)
 
+***
+
+Il faut supprimer tout les lignes d'un même User MobiLink sauf le dernier.
+
+    select U.name , max(S.last_upload_time) , max(S.last_download_time) 
+    from ml_subscription S join ml_user U on S.user_id=U.user_id
+    group by U.name
 
 ***
 
